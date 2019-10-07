@@ -105,7 +105,7 @@ response：
           "id": "3263a2b3-a69d-d6b1-34f8-36a6e3340cd2",
           "price": 0.3,
           "adid": "ciginaltest",
-          "nurl": "https://waytoprtbasia.com/rtb/win/geniee/${AUCTION_PRICE}/42.378/-71.227/ciginaltest/genetest300x250/3263a2b3-a69d-d6b1-34f8-36a6e3340cd2/junk1.com/geniee/98/99201/166.137.138.18/SAFARI/IOS/5/iOS4(iPhone)/27980c3303b747ddbf0d9532f7570689/workcacenter.space",
+          "nurl": "https://waytoprtbasia.com/rtb/win/geniee/${AUCTION_PRICE}/42.378/-71.227/ciginaltest/genetest300x250/3263a2b3-a69d-d6b1-34f8-36a6e3340cd2/junk1.com/geniee/98/99201/166.137.138.18/SAFARI/IOS/5/iOS4(iPhone)/27980c3303b747ddbf0d9532f7570689",
           "cid": "ciginaltest",
           "crid": "genetest300x250",
           "iurl": "undefined",
