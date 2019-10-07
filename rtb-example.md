@@ -98,16 +98,16 @@ response：
 {
   "seatbid": [
     {
-      "seat": "geniee-226",
+      "seat": "152-id",
       "bid": [
         {
-          "impid": "3263a2b3-a69d-d6b1-34f8-36a6e3340cd2",
-          "id": "3263a2b3-a69d-d6b1-34f8-36a6e3340cd2",
-          "price": 0.3,
+          "impid": "35c22289-06e2-48e9-a0cd-94aeb79fab43-1",
+          "id": "35c22289-06e2-48e9-a0cd-94aeb79fab43",
+          "price": 0.2,
           "adid": "ciginaltest",
-          "nurl": "https://waytoprtbasia.com/rtb/win/geniee/${AUCTION_PRICE}/42.378/-71.227/ciginaltest/genetest300x250/3263a2b3-a69d-d6b1-34f8-36a6e3340cd2/junk1.com/geniee/98/99201/166.137.138.18/SAFARI/IOS/5/iOS4(iPhone)/27980c3303b747ddbf0d9532f7570689",
+          "nurl": "https://waytoprtbasia.com/rtb/win/152media/${AUCTION_PRICE}/42.378/-71.227/ciginaltest/test300x250/35c22289-06e2-48e9-a0cd-94aeb79fab43/junk1.com/152media/98/99201/166.137.138.18/SAFARI/IOS/5/iOS4(iPhone)/00dd9408474c41a6ae30242dadc4320d",
           "cid": "ciginaltest",
-          "crid": "genetest300x250",
+          "crid": "test300x250",
           "iurl": "undefined",
           "w": 300,
           "h": 250,
@@ -122,7 +122,7 @@ response：
   "ext": {
     "thirdparty": 0
   },
-  "id": "3263a2b3-a69d-d6b1-34f8-36a6e3340cd2",
-  "bidid": "3263a2b3-a69d-d6b1-34f8-36a6e3340cd2",
+  "id": "35c22289-06e2-48e9-a0cd-94aeb79fab43",
+  "bidid": "35c22289-06e2-48e9-a0cd-94aeb79fab43",
   "cur": "USD"
 }
